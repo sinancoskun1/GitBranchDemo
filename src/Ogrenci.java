@@ -2,6 +2,7 @@ public class Ogrenci {
 
     private String isim;
     private int yas;
+    private String bolum;
 
     public Ogrenci(String isim, int yas) {
         this.isim = isim;
