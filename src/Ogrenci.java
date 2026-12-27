@@ -9,7 +9,7 @@ public class Ogrenci {
     }
 
     public void bilgileriGoster() {
-        System.out.println("İsim: " + isim);
+        System.out.println("Öğrenci adı: " + isim);
         System.out.println("Yaş: " + yas);
     }
 }
